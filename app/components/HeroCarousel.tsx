@@ -31,7 +31,7 @@ const slides: Slide[] = [
         title: "Plushie Odyssey",
         description: "Plushie Odyssey is a charming anime-style tactical strategy game set in a fantasy world threatened by dark monster armies, where victory and the safety of the realm depend not only on courage, but on your tactical prowess in forming formations and leading the guardian knights.",
         bgColor: "from-rose-900/80 via-rose-800/60 to-transparent",
-        bgImage: "/images/plushie-odyssey.png",
+        bgImage: "/images/plushie-odyssey/plushie-odyssey-2.png",
     },
 ];
 

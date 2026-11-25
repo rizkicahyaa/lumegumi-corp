@@ -122,7 +122,7 @@ export default function Contact() {
                         <div className="absolute top-6 left-8 w-1.5 h-1.5 rounded-full bg-white/15 pointer-events-none" />
 
                         {/* Karakter: mobile full-width relative, desktop tetap absolute nempel bawah */}
-                        <img src="/images/plushie-char.png" alt="Plushie Character" className="relative w-full max-w-[340px] h-auto object-contain mx-auto lg:absolute lg:bottom-0 lg:left-1/2 lg:-translate-x-1/2 lg:w-full lg:max-w-none" onContextMenu={(e) => e.preventDefault()} onDragStart={(e) => e.preventDefault()} />
+                        <img src="/images/plushie-odyssey/plushie-char.png" alt="Plushie Character" className="relative w-full max-w-[340px] h-auto object-contain mx-auto lg:absolute lg:bottom-0 lg:left-1/2 lg:-translate-x-1/2 lg:w-full lg:max-w-none" onContextMenu={(e) => e.preventDefault()} onDragStart={(e) => e.preventDefault()} />
                     </div>
                 </div>
             </div>
