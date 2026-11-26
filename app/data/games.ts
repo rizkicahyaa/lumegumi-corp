@@ -127,7 +127,7 @@ export const games: Game[] = [
         longDescription: "Plushie Odyssey is a captivating tactical strategy and defense game set in an enchanting anime fantasy world. Command your army of adorable yet formidable guardian knights as they face off against relentless waves of darkness. Master formation tactics, upgrade your units, and protect your kingdom from the encroaching evil. With gorgeous anime-inspired visuals and deep strategic gameplay, Plushie Odyssey offers a unique blend of cute aesthetics and intense tactical combat.",
         image: "/images/plushie-odyssey/plushie-odyssey-2.png",
         bannerImage: "/images/plushie-odyssey/plushie-odyssey-banner.png",
-        gallery: ["/images/plushie-odyssey/plushie-3.png", "/images/plushie-odyssey/plushie-4.png", "/images/plushie-odyssey/plushie-5.png", "/images/plushie-odyssey/plushie-6.png"],
+        gallery: ["/images/plushie-odyssey/plushie-7.png", "/images/plushie-odyssey/plushie-3.png", "/images/plushie-odyssey/plushie-4.png", "/images/plushie-odyssey/plushie-5.png", "/images/plushie-odyssey/plushie-6.png"],
         tags: ["Anime", "Tactical", "Fantasy"],
         link: "https://embohtotally.itch.io/plushie-odessy",
         platform: ["PC (itch.io)", "Browser"],
