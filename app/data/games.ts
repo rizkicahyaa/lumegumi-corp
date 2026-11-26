@@ -38,7 +38,7 @@ export const games: Game[] = [
         longDescription: "Bean & Debt is a charming time and resource management strategy game that takes you on an enchanting journey through a whimsical medieval fairy-tale world. With a stunning 2.5D cartoon art style, you'll manage your kingdom's resources, balance your economy, and unravel mysteries lurking beneath the surface of this magical realm. Every decision you make counts — from harvesting magical beans to managing debt with fantastical creditors. Can you build a thriving kingdom without losing everything you've worked for?",
         image: "/images/slide-1.png",
         bannerImage: "/images/slide-1.png",
-        gallery: ["/images/slide-1.png", "/images/bean-and-debt-2.png", "/images/bean-and-debt-char.png"],
+        gallery: ["/images/bean-and-debt/bean-debt-1.jpg", "/images/bean-and-debt/bean-debt-2.jpg", "/images/bean-and-debt/bean-debt-3.jpg", "/images/bean-and-debt/bean-debt-4.jpg"],
         tags: ["2.5D", "Strategy", "Medieval"],
         link: "https://store.steampowered.com/app/4515610/Bean__Debt/?beta=0",
         platform: ["PC (Steam)"],
