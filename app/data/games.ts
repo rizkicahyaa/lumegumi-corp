@@ -171,7 +171,7 @@ export const games: Game[] = [
         longDescription: "Echo Chamber is a mind-bending puzzle strategy game that traps you inside an ever-shifting acoustic labyrinth. You must predict how sound waves bounce and reflect off the environment to solve increasingly complex puzzles. With its eerie 2.5D atmosphere, each chamber presents unique challenges that test your spatial reasoning and strategic thinking. One wrong move and the echoes consume you — can you find the exit before you're lost in the resonance forever?",
         image: "/images/echo-chamber.png",
         bannerImage: "/images/echo-chamber.png",
-        gallery: ["/images/echo-chamber.png"],
+        gallery: ["/images/echo-chamber/echo-chamber-1.jpg", "/images/echo-chamber/echo-chamber-2.jpg", "/images/echo-chamber/echo-chamber-3.jpg", "/images/echo-chamber/echo-chamber-4.jpg", "/images/echo-chamber/echo-chamber-5.jpg"],
         tags: ["2.5D", "Puzzle", "Strategy"],
         link: "https://versequest.itch.io/echo-chamber",
         platform: ["PC (itch.io)", "Browser"],
