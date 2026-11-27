@@ -83,7 +83,7 @@ export const games: Game[] = [
         longDescription: "Step into the fuzzy paws of Saffron the fox at a vibrant carnival festival. Fox Gotta Eat is a delightful risk management strategy game where every coin counts and every spin of the wheel could be your last. Wager wisely, know when to walk away, and keep Saffron fed through the dazzling, neon-lit fairgrounds. With charming 2D visuals and addictive gameplay loops, this game tests your ability to weigh risk against reward in the most colourful way possible.",
         image: "/images/fox-gotta-eat-3.png",
         bannerImage: "/images/fox-gotta-eat.png",
-        gallery: ["/images/fox-gotta-eat-3.png", "/images/fox-gotta-eat-2.png", "/images/fox-gotta-eat.png"],
+        gallery: ["/images/fox-gotta-eat/fge-1.png", "/images/fox-gotta-eat/fge-2.png", "/images/fox-gotta-eat/fge-3.png", "/images/fox-gotta-eat/fge-4.png", "/images/fox-gotta-eat/fge-5.png"],
         tags: ["2D", "Casual", "Carnival"],
         link: "https://revmagames.itch.io/foxgottaeat",
         platform: ["PC (itch.io)", "Browser"],
