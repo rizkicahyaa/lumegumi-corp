@@ -259,7 +259,7 @@ export const games: Game[] = [
         longDescription: "Piece By Piece is a serene and satisfying puzzle game that invites you to slow down and reconstruct a world, one piece at a time. With its calming visual aesthetic and meditative soundtrack, this game is designed to melt away stress while delivering genuinely rewarding puzzle gameplay. Each piece you place brings a fragmented world back to life, revealing beautiful vistas and hidden stories. Perfect for anyone seeking a relaxing, yet engaging experience.",
         image: "/images/piece-by-piece.png",
         bannerImage: "/images/piece-by-piece.png",
-        gallery: ["/images/piece-by-piece.png"],
+        gallery: ["/images/piece-by-piece/pbp-1.png", "/images/piece-by-piece/pbp-2.png", "/images/piece-by-piece/pbp-3.png", "/images/piece-by-piece/pbp-4.png", "/images/piece-by-piece/pbp-5.png"],
         tags: ["Puzzle", "Relaxing", "Casual"],
         link: "https://embohtotally.itch.io/piece-by-piece",
         platform: ["PC (itch.io)", "Browser"],
