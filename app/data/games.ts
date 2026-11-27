@@ -215,7 +215,7 @@ export const games: Game[] = [
         longDescription: "Path of Lumino is a student project created for GAMESEED 2025 that invites you to guide a small being of light through a breathtaking world of contrasting light and shadow. Navigate through intricate puzzles where light is both your guide and your greatest challenge. Shift between illuminated and darkened realms, discover hidden paths, and unveil the story of Lumino's journey in this unique and thought-provoking experience.",
         image: "/images/path-of-lumino.jpg",
         bannerImage: "/images/path-of-lumino.jpg",
-        gallery: ["/images/path-of-lumino.jpg"],
+        gallery: ["/images/path-of-lumino/path-lumino-1.png", "/images/path-of-lumino/path-lumino-2.png", "/images/path-of-lumino/path-lumino-3.png", "/images/path-of-lumino/path-lumino-4.png", "/images/path-of-lumino/path-lumino-5.png"],
         tags: ["Student Project", "Gameseed 2025", "Creative"],
         link: "https://embohtotally.itch.io/path-of-lumino",
         platform: ["PC (itch.io)", "Browser"],
