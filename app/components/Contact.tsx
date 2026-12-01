@@ -65,8 +65,8 @@ export default function Contact() {
                     <div>
                         <div className="mb-7" data-aos="fade-up">
                             <h2 id="contact-heading" className={`${lilitaOne.className} text-white text-3xl lg:text-4xl flex items-center gap-4`}>
-                                <img src="/images/lume-gumi-star.png" alt="Star" width={30} />
                                 Get in Touch
+                                <img src="/images/lume-gumi-star.png" alt="Star" width={30} />
                             </h2>
                         </div>
 
